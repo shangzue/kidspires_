@@ -1,0 +1,390 @@
+body {
+  background-color: #f5e0e4;
+  font-family: 'Nunito', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  text-align: left;
+  text-indent: 60px;
+  color: #001c42;
+}
+
+p {
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 20px 40px;
+  text-align: justify;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #e3dcd3;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  
+  
+}
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+.nav-links a {
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  color: teal;
+}
+
+.nav-links a:hover {
+  color: #001c42; 
+}
+
+
+/* Search */
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: teal;
+  border-radius: 20px;    /* smaller radius for a slimmer pill */
+  padding: 4px 14px;      /* reduced vertical padding to make background thinner */
+  color: white;
+  height: 36px;           /* enforce a thinner height */
+  width: auto;
+  max-width: 340px;
+  flex-shrink: 0;    
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  padding: 0 6px;         /* keep only horizontal padding inside input */
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  font-family: 'Nunito', sans-serif;
+  height: 100%;
+  line-height: 36px;
+}
+
+.search-container input::placeholder {
+  color: rgba(255,255,255,0.9);
+}
+
+img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Story Section */
+.story {
+  color: rgb(3, 3, 49);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 5px auto;
+  max-width: 900px;
+}
+
+.story-box {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  font-style: italic;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Team Section */
+.team-member {
+  text-align: center;
+  margin: 40px 20px;
+}
+
+.team-member img {
+  width: 80%;
+  max-width: 800px;
+  border-radius: 12px;
+}
+
+.text-box {
+  background-color: whitesmoke;
+  color: rgb(3, 3, 49);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px auto;
+  font-style: italic;
+  max-width: 800px;
+  transition: transform 0.3s, background-color 0.3s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.text-box:hover {
+  background-color: burlywood;
+  transform: translateY(-5px);
+}
+
+/* Related Topics */
+.reltops {
+  background-color: whitesmoke;
+  color: rgb(243, 71, 100);
+  padding: 20px;
+  border-radius: 8px;
+  margin: 40px auto;
+  max-width: 900px;
+}
+
+.reltops ul {
+  list-style-type: disc;
+  padding-left: 40px;
+  font-family: 'Nunito', sans-serif;
+}
+
+.reltops a {
+  text-decoration: none;
+  color: teal;
+  font-weight: bold;
+}
+
+.sitefooter {
+  text-align: center;
+}
+
+/* Container for all logo boxes */
+.logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;         /* space between boxes */
+  flex-wrap: wrap;   /* wrap on smaller screens */
+  padding: 20px 0;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.logo-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 200px;
+  height: 280px;
+}
+
+.logo-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.logo-box img {
+  max-width: 100%;
+  max-height: 75px;
+  width: 75px;
+  height: 75px;
+  display: block;
+}
+
+.logo-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.logo-box ul li {
+  font-size: 16px;
+  color: #3c1d57;
+  font-weight: 600;
+}
+
+/* Explore button */
+.explore-btn {
+  background-color: teal;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  margin-top: auto;
+}
+
+.explore-btn:hover {
+  background-color: teal;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .logos {
+    gap: 20px;
+    padding: 10px 0;
+  }
+
+  .logo-box {
+    width: 160px;
+    padding: 15px;
+  }
+
+  .logo-box img {
+    max-width: 120px;
+    max-height: 60px;
+  }
+}
+
+
+/* Remove bullets for related topics list */
+.reltops ul {
+  list-style: none;    /* no bullets */
+  padding-left: 0;     /* remove left padding */
+  margin-left: 0;      /* ensure no extra offset */
+}
+
+
+
+/* Footer styles */
+.footer {
+  padding: 60px 80px;
+  background: teal;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1px;
+  margin-bottom: 40px;
+}
+.footer-column p {
+  margin: 6px 0;
+  font-size: 13px;
+  color: #ffffff;
+  cursor: pointer;
+}
+.footer-column p:hover {
+  color: #fff;
+}
+.footer-column img {
+  width: 150px;
+}
+.logo {
+  font-size: 24px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+.tagline {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #ccc;
+  letter-spacing: 1px;
+}
+.footer-line {
+  border: none;
+  border-top: 1px solid #fff;
+  margin: 10px;
+}
+.footer-bottom p {
+  text-align: center;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.social {
+  width: 78px;
+  height: 78px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+  background-color: white;
+}
+
+.social:hover {
+  transform: scale(1.15);
+  background: rgba(255,255,255,0.15);
+}
+
+/* Sprite containers */
+.img-container,
+.img-container-tw,
+.img-container-ig {
+  width: 78px;
+  height: 78px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Facebook */
+.img-container img {
+  position: absolute;
+  background-color: white;
+  overflow: visible;
+  width: auto;
+  height: 500px;          /* zoom out */
+  top: -9.5px;            /* center vertically */
+  right: 10px;          /* center horizontally */
+  object-fit: none;
+  object-position: -359px -185px;   /* corrected position */
+
+  transform: scale(1);
+  transform-origin: top left;  
+}
+
+/* Twitter */
+.img-container-tw img {
+  position: relative;
+  overflow: visible;
+  width: auto;
+  height: 90px;         
+  top: 2px;           
+  left: 16px;           
+  object-fit: none;
+  background-color: white;
+  object-position: -168px -366px;   
+  transform: scale(0.5);            /* zoomed out */
+  transform-origin: top left;
+}
+
+/* Instagram */
+.img-container-ig img {
+  background-color: white;
+  position: relative;
+  overflow: visible;
+  width: 600px;
+  height: 315px;          /* zoom out */
+  top: -4px;            /* center vertically */
+  left: 13px;
+  object-fit: none;
+  object-position: -748px -364px;   /* corrected position */
+  transform: scale(0.6);            /* zoomed out */
+  transform-origin: top left;
+}
+
+/* Background position for each icon */
+.sprite.fb { background-position: -369px -180px; }
+.sprite.tw { background-position: -176px -378px; }
+.sprite.ig { background-position: -756px -376px; }
